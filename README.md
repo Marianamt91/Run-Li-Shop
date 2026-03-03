@@ -1,12 +1,12 @@
-# 📦 Run_li_shop
+# Run_li_shop
 Sistema de gestión de inventarios y trazabilidad de pedidos.
 
-## 🚀 Funcionalidades
+## Funcionalidades
 * Control de stock mínimo.
 * Registro de folios de embarque.
 * Análisis de costos de importación.
 
-## 🛠️ Tech Stack
+## Tech Stack
 * MySQL
 * VS Code
 * Git
